@@ -1,6 +1,12 @@
-@Api_HostAddress = http://localhost:5075
+POST http://localhost:5075/api/florists
+Content-Type: application/json
 
-GET {{Api_HostAddress}}/weatherforecast/
-Accept: application/json
+{
+  "name": "רחל רובינשטיין",
+  "phone": "052-7614436",
+  "address": "מודיעין עילית"
+}
 
 ###
+
+GET http://localhost:5075/api/florists
